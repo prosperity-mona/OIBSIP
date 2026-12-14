@@ -63,7 +63,7 @@ body {
 }
 
 #mini {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)), url('water pic.jpeg');
+    background-image:url('waterpic.jpeg');
     background-size: cover;
     background-position: center;
     border-radius: 12px;
@@ -128,7 +128,7 @@ body {
 
 .feature-card {
     padding: 30px 20px;
-    background-image: linear-gradient(rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.86)), url('water pic.jpeg');
+    background-image:url('waterpic.jpeg');
     background-size: cover;
     background-position: center;
     border-radius: 10px;
@@ -151,7 +151,7 @@ body {
 }
 
 footer {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url('waterpic2.webp');
+    background-image:url('waterpic2.webp');
     background-size: cover;
     background-position: center;
     color: rgb(15, 14, 14);
