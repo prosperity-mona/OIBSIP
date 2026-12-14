@@ -1,0 +1,198 @@
+
+/* General page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: black ;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #074bea;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #183344;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background-color:#074bea;
+}
+
+/* Hero section */
+.hero {
+    border-radius: 50px;
+    border-top: 5px solid #0f0fef;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background: white;
+   
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+#mini {
+    background-image: url('water pic.jpeg');
+    background-size: cover;
+    border-radius: 0px;
+    padding: 30px;
+}
+
+.eyebrow {
+    border-bottom:#074bea 2px solid;
+    color: #070e0f;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #2015ee;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.hero-button:hover {
+    color: #074bea;
+    font-weight: bold;
+    background-color: #f7f8fa;
+    border:solid 2px #074bea;
+}   
+
+/* Features */
+.features {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.features h2,
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    margin-bottom: 35px;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    padding: 30px 20px;
+    background-image: url('water pic.jpeg');
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.feature-card h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+/* About */
+.about {
+    padding: 80px 12%;
+    text-align: center;
+    background-color: white;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Footer */
+footer {
+    background-image: url('waterpic2.webp');
+    color: rgb(15, 14, 14);
+    font-size: 15px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+    color: black;
+}
+
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+}
