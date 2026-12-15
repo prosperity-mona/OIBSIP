@@ -25,7 +25,12 @@ button.addEventListener("click", function() {
     } else {
         celsius = temperature - 273.15;
     }
-
+    
+    if (celsius < -273.15) {
+    result.textContent =
+        "Invalid temperature! Below absolute zero.";
+    return;
+    }
     let converted;
 
     if (to === "celsius") {
