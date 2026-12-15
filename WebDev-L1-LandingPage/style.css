@@ -15,16 +15,18 @@ body {
 }
 
 .navbar {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+   
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 8%;
     background-color: #ffffff;
 }
-
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
 .logo {
     font-size: 25px;
     font-weight: bold;
