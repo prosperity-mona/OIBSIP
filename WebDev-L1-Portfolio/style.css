@@ -18,6 +18,10 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 10px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
 }
 
 .logo {
@@ -229,4 +233,17 @@ h2::after {
     background: #dce6e2;
     border-color: #829b9b;
     box-shadow: 0 5px 15px #647d8222;
+}
+.avatar {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: #647d82;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
 }
