@@ -1,0 +1,85 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.converter {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 4px 15px rgb(51, 197, 238) ;
+}
+
+h1 {
+    text-align: center;
+    color: #0be2f1;
+    font-size: 25px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.units, .output {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.units > div {
+    flex: 1;
+    min-width: 0;
+}
+
+button {
+    padding: 12px 20px;
+    background: #0be2f1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+     box-shadow: 0 0px 5px rgb(51, 197, 238) ;
+}
+
+button:hover {
+    background: #10c7df;
+}
+
+#result {
+    flex: 1;
+    background: white;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #cccccc;
+    text-align: center;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+     box-shadow: 0 4px 6px rgb(175, 178, 179) ;
+}
+
+@media (max-width: 350px) {
+    .output {
+        flex-wrap: wrap;
+    }
+}

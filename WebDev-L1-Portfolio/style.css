@@ -1,0 +1,232 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f3ef;
+    color: #343c45;
+    line-height: 1.5;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 7%;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #647d82;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+}
+
+nav a {
+    color: #343c45;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.hero {
+    min-height: 0;
+    padding: 55px 9%;
+    background: linear-gradient(120deg, #e4e8e2, #d5dfdd, #eee8df);
+}
+
+.intro, .tag {
+    color: #829b9b;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: clamp(38px, 5vw, 55px);
+    line-height: 1.1;
+    margin: 10px 0;
+}
+
+h1 span {
+    color: #829b9b;
+}
+
+.description {
+    max-width: 450px;
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: #647d82;
+    color: white;
+    padding: 8px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 6px;
+}
+
+section:not(.hero) {
+    padding: 25px 9%;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 3px 0 10px;
+}
+
+#about p:not(.tag) {
+    max-width: 700px;
+    margin-bottom: 7px;
+}
+
+#skills {
+    background: #e9eeeb;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skills div {
+    background: white;
+    padding: 7px 13px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.projects article {
+    background: #e9eeeb;
+    padding: 15px;
+    border-radius: 7px;
+}
+
+.projects span {
+    font-size: 10px;
+    color: #829b9b;
+}
+
+.projects h3 {
+    font-size: 19px;
+    margin: 6px 0;
+}
+
+#contact {
+    background: #e4e8e2;
+}
+
+.github a {
+    color: #647d82;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 7%;
+    font-size: 11px;
+    color: #777;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 45px 7%;
+    }
+
+    section:not(.hero) {
+        padding: 22px 7%;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* Navigation hover effect */
+nav a {
+    padding: 7px 12px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background: #d5dfdd;
+    color: #435e63;
+    transform: translateY(-3px);
+}
+
+/* Heading underline */
+h2 {
+    display: table;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 108%;
+    height: 3px;
+    background: #829b9b;
+    border-radius: 5px;
+    margin-top: 4px;
+}
+
+/* Skills hover effect */
+.skills div {
+    transition: 0.3s ease;
+    cursor: default;
+}
+
+.skills div:hover {
+    background: #647d82;
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px #647d8233;
+}
+
+/* Featured projects hover */
+.projects article {
+    transition: 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.projects article:hover {
+    transform: translateY(-5px);
+    background: #dce6e2;
+    border-color: #829b9b;
+    box-shadow: 0 5px 15px #647d8222;
+}
